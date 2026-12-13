@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite it using this metadata."
+title: "clinical-causal-mediation-cli: causal mediation analysis and Imai sensitivity analysis"
+abstract: >-
+  A pure Python standard library command-line tool and library for linear
+  causal mediation analysis with continuous mediators and outcomes. It reports
+  the average causal mediation effect (ACME), average direct effect (ADE),
+  total effect and proportion mediated, with Sobel, delta-method, seeded Monte
+  Carlo and nonparametric bootstrap inference, plus Imai residual-correlation
+  sensitivity analysis and dependency-free SVG figures. Results are
+  cross-verified against independent base-R 4.6.1 calculations.
+authors:
+  - name: "clinical-causal-mediation-cli contributors"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/871922384/clinical-causal-mediation-cli"
+url: "https://github.com/871922384/clinical-causal-mediation-cli"
+keywords:
+  - causal inference
+  - mediation analysis
+  - sensitivity analysis
+  - ACME
+  - clinical research
+  - Python
+  - R

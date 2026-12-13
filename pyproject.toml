@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-causal-mediation"
+version = "1.0.0"
+description = "Pure-stdlib causal mediation analysis and Imai sensitivity analysis for clinical studies"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "clinical-causal-mediation-cli contributors" },
+]
+keywords = [
+  "causal inference",
+  "mediation analysis",
+  "sensitivity analysis",
+  "ACME",
+  "clinical research",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Healthcare Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/871922384/clinical-causal-mediation-cli"
+Repository = "https://github.com/871922384/clinical-causal-mediation-cli"
+Issues = "https://github.com/871922384/clinical-causal-mediation-cli/issues"
+Changelog = "https://github.com/871922384/clinical-causal-mediation-cli/releases"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+dev = ["pytest>=8.0", "build>=1.0", "twine>=5.0"]
+
+[project.scripts]
+clinical-mediation = "clinical_mediation.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "r_parity: cross-verification against base R 4.6.1 (requires Rscript)",
+]
